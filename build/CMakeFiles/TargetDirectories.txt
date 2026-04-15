@@ -1,0 +1,3 @@
+C:/Users/Ayush Dixit/OneDrive/Documents/Desktop/C Project/build/CMakeFiles/snake_game.dir
+C:/Users/Ayush Dixit/OneDrive/Documents/Desktop/C Project/build/CMakeFiles/edit_cache.dir
+C:/Users/Ayush Dixit/OneDrive/Documents/Desktop/C Project/build/CMakeFiles/rebuild_cache.dir
